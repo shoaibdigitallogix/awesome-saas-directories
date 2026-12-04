@@ -74,6 +74,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 | [StackLedge](https://www.stackledge.com) | 48 | Dofollow | Freemium | Human-reviewed; automation, AI, SaaS and n8n |
 | [ToolVerified](https://www.toolverified.com) | 47 | Dofollow | Free | Human-reviewed general tool directory |
 | [FeaturedLane](https://www.featuredlane.com) | 37 | Dofollow | Free | Human-reviewed general Ai, SaaS and tool directory |
+| [Vibeshelf](https://vibeshelf.pro) | — | Freemium (Dofollow paid / Nofollow free) | Freemium ($9 fast-track) | Editorial gallery for vibe-coded & AI-built apps; free 7-day queue or $9 instant dofollow |
 
 ## Nofollow but still worth it
 
