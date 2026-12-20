@@ -74,6 +74,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 | [StackLedge](https://www.stackledge.com) | 48 | Dofollow | Freemium | Human-reviewed; automation, AI, SaaS and n8n |
 | [ToolVerified](https://www.toolverified.com) | 47 | Dofollow | Free | Human-reviewed general tool directory |
 | [FeaturedLane](https://www.featuredlane.com) | 37 | Dofollow | Free | Human-reviewed general Ai, SaaS and tool directory |
+| [TOOLPORT](https://toolportmarket.com/en/submit/) | — | — | Free (optional $29 Fast Track) | AI tool directory published in 13 languages; no badge required. Checked 2026-12-21 |
 
 ## Nofollow but still worth it
 
