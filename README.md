@@ -74,6 +74,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 | [StackLedge](https://www.stackledge.com) | 48 | Dofollow | Freemium | Human-reviewed; automation, AI, SaaS and n8n |
 | [ToolVerified](https://www.toolverified.com) | 47 | Dofollow | Free | Human-reviewed general tool directory |
 | [FeaturedLane](https://www.featuredlane.com) | 37 | Dofollow | Free | Human-reviewed general Ai, SaaS and tool directory |
+| [Stepthrough](https://learn.ynteractive.com/content/ai-tools) | 44 | Dofollow | Free | Human-reviewed AI tools directory (2,400+ tools) with hands-on lessons |
 
 ## Nofollow but still worth it
 
