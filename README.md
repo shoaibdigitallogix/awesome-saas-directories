@@ -61,6 +61,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 | [TrustRadius](https://www.trustradius.com) | 72 | Dofollow | Free | No paid placement in rankings |
 | [SaaS Adviser](https://saasadviser.co) | 72 | Dofollow | Free | 1-3 day review |
 | [TinyLaunch](https://www.tinylaunch.com) | 72 | Dofollow | Free | Permanent dofollow listing |
+| [Tool Index](https://toolindex.net) | 71 | Dofollow | Freemium | AI tools, SaaS and developer software; free tier needs a link back and waits about eight weeks, paid from $19.99 one-time |
 | [Toolify](https://www.toolify.ai) | 70 | Verify | Freemium | 2-4 week free queue; roughly $100 to express |
 | [Future Tools](https://www.futuretools.io) | 69 | Dofollow | Free | Hand-curated, low acceptance rate |
 | [Futurepedia](https://www.futurepedia.io) | 65 | Verify | Freemium | Largest business-focused AI directory; paid slots optional |
