@@ -69,6 +69,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 
 | Directory | DR | Link | Cost | Notes |
 |---|---|---|---|---|
+| [RankInPublic](https://rankinpublic.xyz/agents) | 55 | Dofollow | Free | Keyless Agent API (`/api/agent/submit`, `/llms.txt`); free instant nofollow or free dofollow via badge/social post |
 | [Peerlist](https://peerlist.io) | 52 | Dofollow | Free | Instant listing; doubles as a personal profile |
 | [MicroLaunch](https://microlaunch.net) | 42 | Dofollow | Free | Daily launches, products get scored |
 | [StackLedge](https://www.stackledge.com) | 48 | Dofollow | Freemium | Human-reviewed; automation, AI, SaaS and n8n |
