@@ -74,6 +74,7 @@ Maintained by the team behind [StackLedge](https://www.stackledge.com).
 | [StackLedge](https://www.stackledge.com) | 48 | Dofollow | Freemium | Human-reviewed; automation, AI, SaaS and n8n |
 | [ToolVerified](https://www.toolverified.com) | 47 | Dofollow | Free | Human-reviewed general tool directory |
 | [FeaturedLane](https://www.featuredlane.com) | 37 | Dofollow | Free | Human-reviewed general Ai, SaaS and tool directory |
+| [AffiliList](https://www.affililist.com/submit) | 30+ | Dofollow | Paid ($39 one-time) | Curated directory of 1,000+ verified SaaS and AI affiliate programs |
 
 ## Nofollow but still worth it
 
